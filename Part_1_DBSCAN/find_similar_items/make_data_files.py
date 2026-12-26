@@ -54,7 +54,7 @@ def main():
     labels = db.labels_
     best_labels_df = data_df.copy()
     best_labels_df["labels"] = labels
-    best_labels_df.to_csv("best_labels_data.csv")
+    best_labels_df.to_csv("Data/best_labels_data.csv")
 
     # This one has very few outliers and the labels are a lot more balanced than many others I've obtained.
     # However, it has 23 labels, which is more than the maximum given in the project instructions, and it has a few labels that only occur twice,
@@ -64,7 +64,7 @@ def main():
     labels = db.labels_
     few_outliers_df = data_df.copy()
     few_outliers_df["labels"] = labels
-    few_outliers_df.to_csv("few_outliers_data.csv")
+    few_outliers_df.to_csv("Data/few_outliers_data.csv")
 
     print("Done!")
 
